@@ -1,0 +1,27 @@
+cat > .gitignore << 'EOF'
+# Terraform
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Variables (pueden contener secretos)
+*.tfvars
+*.tfvars.json
+terraform.tfvars
+Thumbs.db
+
+# OS/IDE
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+EOF

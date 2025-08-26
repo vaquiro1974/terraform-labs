@@ -1,0 +1,10 @@
+digraph G {
+  rankdir = "RL";
+  node [shape = rect, fontname = "sans-serif"];
+  "local_file.config_proyecto" [label="local_file.config_proyecto"];
+  "local_file.directorio_outputs" [label="local_file.directorio_outputs"];
+  "local_file.readme" [label="local_file.readme"];
+  "random_id.proyecto_id" [label="random_id.proyecto_id"];
+  "local_file.config_proyecto" -> "random_id.proyecto_id";
+  "local_file.readme" -> "random_id.proyecto_id";
+}

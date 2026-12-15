@@ -1,4 +1,3 @@
-cat > .gitignore << 'EOF'
 # Terraform
 .terraform/
 .terraform.lock.hcl
@@ -15,13 +14,12 @@ override.tf.json
 *.tfvars
 *.tfvars.json
 terraform.tfvars
-Thumbs.db
 
 # OS/IDE
+Thumbs.db
 .DS_Store
 .vscode/
 .idea/
 *.swp
 *.swo
 *~
-EOF
